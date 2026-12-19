@@ -2,7 +2,7 @@
   "scans": [
     {
       "date": "2026-12-19",
-      "scan_time": "2026-12-19T00:24:44.059162Z",
+      "scan_time": "2026-12-19T01:43:12.271582Z",
       "data_source": "polymarket_api",
       "markets_scanned": 0,
       "signals_generated": 0,
