@@ -1,9 +1,9 @@
 {
-  "scan_time": "2026-12-22T22:27:07.756791Z",
+  "scan_time": "2026-12-22T23:23:49.218666Z",
   "scan_date": "2026-12-22",
   "data_source": "polymarket_api",
   "weather_source": "nws",
-  "markets_scanned": 2,
+  "markets_scanned": 4,
   "signals_generated": 0,
   "signals": [],
   "all_markets": [
@@ -36,6 +36,38 @@
       "p_model": 0.06098826291407444,
       "forecast_temp": 7.305555555555557,
       "edge": 0.06048826291407444,
+      "should_trade": false,
+      "filter_reason": "price_too_low"
+    },
+    {
+      "market_id": "7937020",
+      "title": "Lowest temperature in NYC on December 22? - 27\u00b0F or below",
+      "city": "New York City",
+      "threshold_celsius": null,
+      "threshold_celsius_upper": -2.5,
+      "comparison": "<=",
+      "target_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "market_price": 0.0095,
+      "p_model": 0.0018595611388279787,
+      "forecast_temp": 7.305555555555557,
+      "edge": -0.007640438861172021,
+      "should_trade": false,
+      "filter_reason": "price_too_low"
+    },
+    {
+      "market_id": "7937030",
+      "title": "Lowest temperature in NYC on December 22? - 46\u00b0F or higher",
+      "city": "New York City",
+      "threshold_celsius": 7.5,
+      "threshold_celsius_upper": null,
+      "comparison": ">=",
+      "target_date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "market_price": 0.0005,
+      "p_model": 0.47706232417433647,
+      "forecast_temp": 7.305555555555557,
+      "edge": 0.47656232417433647,
       "should_trade": false,
       "filter_reason": "price_too_low"
     }
