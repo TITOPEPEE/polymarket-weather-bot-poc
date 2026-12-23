@@ -1,5 +1,5 @@
 {
-  "scan_time": "2026-12-23T21:26:29.699315Z",
+  "scan_time": "2026-12-23T22:27:19.126488Z",
   "scan_date": "2026-12-23",
   "data_source": "polymarket_api",
   "weather_source": "nws",
@@ -17,9 +17,9 @@
       "target_date": "2026-12-23",
       "end_date": "2026-12-23",
       "market_price": 0.0005,
-      "p_model": 0.10791874440579058,
-      "forecast_temp": 15.016666666666666,
-      "edge": 0.10741874440579058,
+      "p_model": 0.14267545385724045,
+      "forecast_temp": 14.444444444444445,
+      "edge": 0.14217545385724045,
       "should_trade": false,
       "filter_reason": "price_too_low"
     },
@@ -33,9 +33,9 @@
       "target_date": "2026-12-23",
       "end_date": "2026-12-23",
       "market_price": 0.0005,
-      "p_model": 0.058854651376554545,
-      "forecast_temp": 15.016666666666666,
-      "edge": 0.058354651376554545,
+      "p_model": 0.04286483840704913,
+      "forecast_temp": 14.444444444444445,
+      "edge": 0.04236483840704913,
       "should_trade": false,
       "filter_reason": "price_too_low"
     }
